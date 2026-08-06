@@ -1,6 +1,6 @@
 """
 🛰️ Dashboard Streamlit – CNN Network Quality Estimation
-Design: Rose Luxe Ultra Premium | Mode Sombre/Jour | v3.0
+Design: Modern Blue Professional | Mode Sombre/Jour | v3.1
 """
 
 import streamlit as st
@@ -33,55 +33,55 @@ if 'dark_mode' not in st.session_state:
 # ── Dynamic CSS ────────────────────────────────────────────────────────────────
 def get_css(dark):
     if dark:
-        bg_app     = "linear-gradient(160deg, #1a0011 0%, #2d0020 40%, #3b0a24 70%, #1f0016 100%)"
-        bg_card    = "linear-gradient(145deg, rgba(60,10,40,0.95), rgba(40,5,28,0.85))"
-        card_border = "rgba(233,30,140,0.25)"
-        text_main  = "#ffd6e8"
-        text_sub   = "#f48fb1"
-        text_title = "#ff80c0"
-        bg_tab_panel = "rgba(30,5,22,0.85)"
-        bg_tab_list  = "rgba(50,5,35,0.9)"
-        sidebar_bg   = "linear-gradient(200deg, #0d0009 0%, #3b0a24 40%, #6a0f3d 75%, #880e4f 100%)"
-        body_bg      = "#1a0011"
-        section_border = "#e91e8c"
-        metric_val_color = "#ff80c0"
-        grid_color   = "rgba(244,143,177,0.15)"
-        ax_facecolor = "#2d0020"
-        fig_facecolor = "#1a0011"
-        spine_color  = "#880e4f"
-        tick_color   = "#f48fb1"
+        bg_app     = "linear-gradient(160deg, #070b14 0%, #0f2436 40%, #0f172a 70%, #0a0f1a 100%)"
+        bg_card    = "linear-gradient(145deg, rgba(15,36,54,0.95), rgba(15,36,54,0.85))"
+        card_border = "rgba(14,165,233,0.25)"
+        text_main  = "#dbeafe"
+        text_sub   = "#7dd3fc"
+        text_title = "#38bdf8"
+        bg_tab_panel = "rgba(15,23,42,0.85)"
+        bg_tab_list  = "rgba(15,23,42,0.9)"
+        sidebar_bg   = "linear-gradient(200deg, #04070d 0%, #0f172a 40%, #164e63 75%, #0b3d66 100%)"
+        body_bg      = "#070b14"
+        section_border = "#0ea5e9"
+        metric_val_color = "#38bdf8"
+        grid_color   = "rgba(125,211,252,0.15)"
+        ax_facecolor = "#0f2436"
+        fig_facecolor = "#070b14"
+        spine_color  = "#0b3d66"
+        tick_color   = "#7dd3fc"
     else:
         bg_app     = """
-          radial-gradient(ellipse at 10% 20%, rgba(233,30,140,0.10) 0%, transparent 50%),
-          radial-gradient(ellipse at 90% 80%, rgba(194,24,91,0.08) 0%, transparent 50%),
-          linear-gradient(160deg, #fff8fb 0%, #fce4ec 50%, #ffd6e8 100%)"""
-        bg_card    = "linear-gradient(145deg, rgba(255,255,255,0.92), rgba(252,228,236,0.75))"
-        card_border = "rgba(233,30,140,0.15)"
-        text_main  = "#880e4f"
-        text_sub   = "#c2185b"
-        text_title = "#880e4f"
+          radial-gradient(ellipse at 10% 20%, rgba(14,165,233,0.10) 0%, transparent 50%),
+          radial-gradient(ellipse at 90% 80%, rgba(21,101,192,0.08) 0%, transparent 50%),
+          linear-gradient(160deg, #f8fafc 0%, #e0f2fe 50%, #dbeafe 100%)"""
+        bg_card    = "linear-gradient(145deg, rgba(255,255,255,0.92), rgba(224,242,254,0.75))"
+        card_border = "rgba(14,165,233,0.15)"
+        text_main  = "#0b3d66"
+        text_sub   = "#1565c0"
+        text_title = "#0b3d66"
         bg_tab_panel = "rgba(255,255,255,0.45)"
         bg_tab_list  = "rgba(255,255,255,0.5)"
-        sidebar_bg   = "linear-gradient(200deg, #3b0a24 0%, #880e4f 40%, #c2185b 75%, #e91e8c 100%)"
-        body_bg      = "#fff8fb"
-        section_border = "#e91e8c"
-        metric_val_color = "#c2185b"
-        grid_color   = "rgba(244,143,177,0.25)"
-        ax_facecolor = "#fef0f5"
-        fig_facecolor = "#fff8fb"
-        spine_color  = "#c2185b"
-        tick_color   = "#880e4f"
+        sidebar_bg   = "linear-gradient(200deg, #0f172a 0%, #0b3d66 40%, #1565c0 75%, #0ea5e9 100%)"
+        body_bg      = "#f8fafc"
+        section_border = "#0ea5e9"
+        metric_val_color = "#1565c0"
+        grid_color   = "rgba(125,211,252,0.25)"
+        ax_facecolor = "#f1f5f9"
+        fig_facecolor = "#f8fafc"
+        spine_color  = "#1565c0"
+        tick_color   = "#0b3d66"
 
     return f"""
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
 
   :root {{
-    --rose-900:  #880e4f;
-    --rose-700:  #c2185b;
-    --rose-500:  #e91e8c;
-    --rose-300:  #f48fb1;
-    --rose-100:  #fce4ec;
+    --rose-900:  #0b3d66;
+    --rose-700:  #1565c0;
+    --rose-500:  #0ea5e9;
+    --rose-300:  #7dd3fc;
+    --rose-100:  #e0f2fe;
     --good:      #00c853;
     --avg:       #ff9100;
     --poor:      #ff1744;
@@ -108,12 +108,12 @@ def get_css(dark):
 
   /* ─── Hero Banner ────────────────────────────────── */
   .hero-banner {{
-    background: linear-gradient(135deg, #880e4f 0%, #c2185b 30%, #e91e8c 60%, #d81b6a 85%, #ad1457 100%);
+    background: linear-gradient(135deg, #0b3d66 0%, #1565c0 30%, #0ea5e9 60%, #0369a1 85%, #0c4a6e 100%);
     border-radius: 28px;
     padding: 2.8rem 2.5rem 2.2rem;
     margin-bottom: 1.8rem;
     text-align: center;
-    box-shadow: 0 16px 56px rgba(136,14,79,0.50), inset 0 1px 0 rgba(255,255,255,0.15);
+    box-shadow: 0 16px 56px rgba(11,61,102,0.50), inset 0 1px 0 rgba(255,255,255,0.15);
     position: relative;
     overflow: hidden;
   }}
@@ -142,7 +142,7 @@ def get_css(dark):
     letter-spacing: -0.02em;
   }}
   .hero-sub {{
-    color: rgba(255,214,232,0.92);
+    color: rgba(219,234,254,0.92);
     font-size: 1rem;
     font-weight: 300;
     letter-spacing: 0.07em;
@@ -182,7 +182,7 @@ def get_css(dark):
     border-radius: 22px;
     padding: 1.4rem 0.9rem;
     text-align: center;
-    box-shadow: 0 4px 24px rgba(194,24,91,0.12), inset 0 1px 0 rgba(255,255,255,0.5);
+    box-shadow: 0 4px 24px rgba(21,101,192,0.12), inset 0 1px 0 rgba(255,255,255,0.5);
     backdrop-filter: blur(14px);
     transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
     margin-bottom: 1rem;
@@ -193,12 +193,12 @@ def get_css(dark):
     content: '';
     position: absolute;
     top: 0; left: 0; right: 0; height: 3px;
-    background: linear-gradient(90deg, #e91e8c, #c2185b, #880e4f);
+    background: linear-gradient(90deg, #0ea5e9, #1565c0, #0b3d66);
     border-radius: 22px 22px 0 0;
   }}
   .metric-card:hover {{
     transform: translateY(-6px) scale(1.02);
-    box-shadow: 0 14px 40px rgba(194,24,91,0.28);
+    box-shadow: 0 14px 40px rgba(21,101,192,0.28);
   }}
   .metric-val {{
     font-family: 'Cormorant Garamond', serif;
@@ -225,7 +225,7 @@ def get_css(dark):
     font-weight: 700;
     color: {text_title};
     border-left: 4px solid;
-    border-image: linear-gradient(180deg, #e91e8c, #c2185b) 1;
+    border-image: linear-gradient(180deg, #0ea5e9, #1565c0) 1;
     padding-left: 1rem;
     margin: 1.8rem 0 1rem 0;
     letter-spacing: -0.01em;
@@ -239,23 +239,23 @@ def get_css(dark):
   /* ─── Sidebar ────────────────────────────────────── */
   section[data-testid="stSidebar"] {{
     background: {sidebar_bg};
-    border-right: 1px solid rgba(233,30,140,0.3);
+    border-right: 1px solid rgba(14,165,233,0.3);
   }}
   section[data-testid="stSidebar"] * {{ color: #fff !important; }}
-  section[data-testid="stSidebar"] label {{ color: #fce4ec !important; font-weight: 500 !important; font-size: 0.84rem !important; }}
+  section[data-testid="stSidebar"] label {{ color: #e0f2fe !important; font-weight: 500 !important; font-size: 0.84rem !important; }}
   section[data-testid="stSidebar"] h2, section[data-testid="stSidebar"] h3 {{
-    color: #ffd6e8 !important;
+    color: #dbeafe !important;
     font-family: 'Cormorant Garamond', serif !important;
   }}
   .sidebar-divider {{
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(255,214,232,0.35), transparent);
+    background: linear-gradient(90deg, transparent, rgba(219,234,254,0.35), transparent);
     margin: 0.7rem 0;
   }}
 
   /* ─── Buttons ────────────────────────────────────── */
   .stButton > button {{
-    background: linear-gradient(135deg, #e91e8c, #c2185b, #880e4f);
+    background: linear-gradient(135deg, #0ea5e9, #1565c0, #0b3d66);
     color: white !important;
     border: none;
     border-radius: 30px;
@@ -264,12 +264,12 @@ def get_css(dark):
     font-size: 0.88rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    box-shadow: 0 4px 18px rgba(233,30,140,0.38);
+    box-shadow: 0 4px 18px rgba(14,165,233,0.38);
     transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
   }}
   .stButton > button:hover {{
-    background: linear-gradient(135deg, #c2185b, #880e4f, #3b0a24);
-    box-shadow: 0 8px 28px rgba(194,24,91,0.55);
+    background: linear-gradient(135deg, #1565c0, #0b3d66, #0f172a);
+    box-shadow: 0 8px 28px rgba(21,101,192,0.55);
     transform: translateY(-3px) scale(1.03);
   }}
 
@@ -280,7 +280,7 @@ def get_css(dark):
     padding: 0.3rem 0.3rem 0;
     gap: 0.2rem;
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(233,30,140,0.18);
+    border: 1px solid rgba(14,165,233,0.18);
     border-bottom: none;
   }}
   .stTabs [data-baseweb="tab"] {{
@@ -295,14 +295,14 @@ def get_css(dark):
     transition: all 0.2s ease;
   }}
   .stTabs [aria-selected="true"] {{
-    background: linear-gradient(135deg, #e91e8c, #c2185b) !important;
+    background: linear-gradient(135deg, #0ea5e9, #1565c0) !important;
     color: white !important;
-    box-shadow: 0 4px 16px rgba(233,30,140,0.38);
+    box-shadow: 0 4px 16px rgba(14,165,233,0.38);
   }}
   .stTabs [data-baseweb="tab-panel"] {{
     background: {bg_tab_panel};
     border-radius: 0 0 18px 18px;
-    border: 1px solid rgba(233,30,140,0.14);
+    border: 1px solid rgba(14,165,233,0.14);
     border-top: none;
     padding: 1.2rem 1rem;
     backdrop-filter: blur(10px);
@@ -324,32 +324,32 @@ def get_css(dark):
   }}
   .live-dot-ring {{
     position: absolute; width: 14px; height: 14px; border-radius: 50%;
-    background: rgba(233,30,140,0.4);
+    background: rgba(14,165,233,0.4);
     animation: pulse-ring 1.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
   }}
   .live-dot-core {{
-    width: 8px; height: 8px; background: #e91e8c; border-radius: 50%;
+    width: 8px; height: 8px; background: #0ea5e9; border-radius: 50%;
     position: relative; z-index: 1;
     animation: pulse-core 1.5s ease-in-out infinite;
   }}
-  .live-text {{ font-weight: 700; color: #e91e8c; font-size: 0.88rem; letter-spacing: 0.08em; }}
+  .live-text {{ font-weight: 700; color: #0ea5e9; font-size: 0.88rem; letter-spacing: 0.08em; }}
 
   /* ─── Progress bar ───────────────────────────────── */
   .stProgress > div > div {{
-    background: linear-gradient(90deg, #e91e8c, #c2185b, #880e4f) !important;
+    background: linear-gradient(90deg, #0ea5e9, #1565c0, #0b3d66) !important;
     border-radius: 10px;
   }}
   .stProgress > div {{
-    background: rgba(233,30,140,0.12);
+    background: rgba(14,165,233,0.12);
     border-radius: 10px;
   }}
 
   /* ─── Dataframe ──────────────────────────────────── */
-  .stDataFrame {{ border-radius: 16px; overflow: hidden; box-shadow: 0 4px 24px rgba(194,24,91,0.12); }}
+  .stDataFrame {{ border-radius: 16px; overflow: hidden; box-shadow: 0 4px 24px rgba(21,101,192,0.12); }}
 
   /* ─── Selectbox / Slider ─────────────────────────── */
   .stSelectbox [data-baseweb="select"] > div {{
-    border-color: rgba(233,30,140,0.3) !important;
+    border-color: rgba(14,165,233,0.3) !important;
     border-radius: 12px !important;
     background: rgba(255,255,255,0.12) !important;
   }}
@@ -357,8 +357,8 @@ def get_css(dark):
   /* ─── Alerts ─────────────────────────────────────── */
   .stAlert {{ border-radius: 16px; }}
   .stSuccess {{ border-left-color: #00c853 !important; }}
-  .stInfo    {{ border-left-color: #e91e8c !important; }}
-  .stSpinner > div {{ border-top-color: #e91e8c !important; }}
+  .stInfo    {{ border-left-color: #0ea5e9 !important; }}
+  .stSpinner > div {{ border-top-color: #0ea5e9 !important; }}
 
   /* ─── Notebook Diagram cards ─────────────────────── */
   .nb-phase-card {{
@@ -366,16 +366,16 @@ def get_css(dark):
     border-radius: 18px;
     padding: 1.1rem 1.3rem;
     margin-bottom: 0.85rem;
-    border-left: 4px solid #e91e8c;
-    box-shadow: 0 3px 14px rgba(194,24,91,0.10);
+    border-left: 4px solid #0ea5e9;
+    box-shadow: 0 3px 14px rgba(21,101,192,0.10);
     transition: all 0.25s ease;
   }}
   .nb-phase-card:hover {{
     transform: translateX(6px);
-    box-shadow: 0 6px 20px rgba(194,24,91,0.18);
+    box-shadow: 0 6px 20px rgba(21,101,192,0.18);
   }}
   .nb-phase-num {{
-    background: linear-gradient(135deg, #e91e8c, #c2185b);
+    background: linear-gradient(135deg, #0ea5e9, #1565c0);
     color: white;
     border-radius: 50%;
     width: 2rem; height: 2rem;
@@ -401,19 +401,19 @@ def get_css(dark):
     border-radius: 18px;
     padding: 1.5rem;
     border: 1px solid var(--card-border);
-    box-shadow: 0 4px 18px rgba(194,24,91,0.1);
+    box-shadow: 0 4px 18px rgba(21,101,192,0.1);
     text-align: center;
     transition: all 0.25s ease;
   }}
-  .arch-box:hover {{ transform: scale(1.02); box-shadow: 0 8px 28px rgba(194,24,91,0.2); }}
+  .arch-box:hover {{ transform: scale(1.02); box-shadow: 0 8px 28px rgba(21,101,192,0.2); }}
   .arch-box h4 {{
     font-family: 'Cormorant Garamond', serif;
     color: {text_title}; font-size: 1.1rem; margin: 0 0 0.5rem;
   }}
   .arch-tag {{
     display: inline-block;
-    background: linear-gradient(135deg, rgba(233,30,140,0.15), rgba(194,24,91,0.1));
-    border: 1px solid rgba(233,30,140,0.3);
+    background: linear-gradient(135deg, rgba(14,165,233,0.15), rgba(21,101,192,0.1));
+    border: 1px solid rgba(14,165,233,0.3);
     border-radius: 12px; padding: 0.2rem 0.6rem;
     font-size: 0.75rem; font-weight: 600; color: {text_sub};
     margin: 0.15rem;
@@ -427,29 +427,35 @@ def get_css(dark):
     gap: 0.3rem;
   }}
   .pipeline-box {{
-    background: linear-gradient(135deg, #e91e8c, #c2185b);
+    background: linear-gradient(135deg, #0ea5e9, #1565c0);
     color: white; border-radius: 14px;
     padding: 0.7rem 1.1rem; font-size: 0.82rem;
     font-weight: 600; text-align: center;
-    box-shadow: 0 4px 14px rgba(233,30,140,0.3);
+    box-shadow: 0 4px 14px rgba(14,165,233,0.3);
     min-width: 90px;
   }}
   .pipeline-arrow {{
-    font-size: 1.4rem; color: #e91e8c; font-weight: bold;
+    font-size: 1.4rem; color: #0ea5e9; font-weight: bold;
   }}
 
   /* ─── Hide Streamlit branding ────────────────────── */
   #MainMenu, footer {{ visibility: hidden; }}
   .block-container {{ padding-top: 1.2rem !important; }}
 
-  /* ─── Toggle dark mode btn ───────────────────────── */
-  .theme-toggle-btn {{
-    position: fixed; top: 0.8rem; right: 0.8rem; z-index: 9999;
-    background: linear-gradient(135deg, #e91e8c, #880e4f);
-    color: white; border: none; border-radius: 50%;
-    width: 42px; height: 42px; font-size: 1.2rem;
-    cursor: pointer; box-shadow: 0 4px 14px rgba(233,30,140,0.4);
-    display: flex; align-items: center; justify-content: center;
+  /* ─── Toggle dark mode btn (icône seule, coin fixe) ─── */
+  section[data-testid="stSidebar"] div.stButton {{
+    height: 0; overflow: visible;
+  }}
+  section[data-testid="stSidebar"] div.stButton > button {{
+    position: fixed; top: 0.4rem; left: 0.5rem; z-index: 9999;
+    width: 30px; height: 30px; min-width: 30px; padding: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0ea5e9, #0b3d66);
+    color: white; border: none; font-size: 0.85rem;
+    box-shadow: 0 3px 10px rgba(14,165,233,0.35);
+  }}
+  section[data-testid="stSidebar"] div.stButton > button p {{
+    margin: 0; font-size: 0.85rem;
   }}
 
   /* ─── Info tooltip card ──────────────────────────── */
@@ -458,7 +464,7 @@ def get_css(dark):
     border-radius: 16px; padding: 1rem 1.3rem;
     border: 1px solid var(--card-border);
     margin-bottom: 1rem;
-    box-shadow: 0 3px 12px rgba(194,24,91,0.08);
+    box-shadow: 0 3px 12px rgba(21,101,192,0.08);
   }}
 </style>
 """, dark
@@ -483,19 +489,19 @@ CLASS_EMOJIS   = {'poor': '🔴', 'average': '🟡', 'good': '🟢'}
 MODULATIONS    = ['BPSK', 'QPSK', '16QAM', 'AM-DSB', 'FM', '8PSK']
 
 ROSE_CMAP = LinearSegmentedColormap.from_list(
-    'rose', ['#3b0a24', '#880e4f', '#c2185b', '#e91e8c', '#f48fb1', '#fce4ec'])
-ROSE_PALETTE = ['#c2185b', '#e91e8c', '#f48fb1', '#880e4f', '#ad1457', '#d81b6a']
+    'rose', ['#0f172a', '#0b3d66', '#1565c0', '#0ea5e9', '#7dd3fc', '#e0f2fe'])
+ROSE_PALETTE = ['#1565c0', '#0ea5e9', '#7dd3fc', '#0b3d66', '#0c4a6e', '#0369a1']
 
 # ── Matplotlib theme helpers ───────────────────────────────────────────────────
 def rose_fig(figsize=(10, 4)):
-    fcolor = '#1a0011' if st.session_state.dark_mode else '#fff8fb'
+    fcolor = '#070b14' if st.session_state.dark_mode else '#f8fafc'
     fig = plt.figure(figsize=figsize, facecolor=fcolor)
     return fig
 
-def style_ax(ax, title='', xlabel='', ylabel='', accent='#c2185b'):
-    fcolor = '#2d0020' if st.session_state.dark_mode else '#fef0f5'
-    tcolor = '#f48fb1' if st.session_state.dark_mode else '#880e4f'
-    lcolor = '#ff80c0' if st.session_state.dark_mode else '#ad1457'
+def style_ax(ax, title='', xlabel='', ylabel='', accent='#1565c0'):
+    fcolor = '#0f2436' if st.session_state.dark_mode else '#f1f5f9'
+    tcolor = '#7dd3fc' if st.session_state.dark_mode else '#0b3d66'
+    lcolor = '#38bdf8' if st.session_state.dark_mode else '#0c4a6e'
     ax.set_facecolor(fcolor)
     for sp in ax.spines.values():
         sp.set_visible(False)
@@ -509,7 +515,7 @@ def style_ax(ax, title='', xlabel='', ylabel='', accent='#c2185b'):
     if title:   ax.set_title(title,   fontsize=11, color=tcolor, fontweight='bold', pad=10)
     if xlabel:  ax.set_xlabel(xlabel, color=lcolor, fontsize=9, labelpad=6)
     if ylabel:  ax.set_ylabel(ylabel, color=lcolor, fontsize=9, labelpad=6)
-    ax.grid(alpha=0.2, color='#f48fb1', linestyle=':', linewidth=0.8)
+    ax.grid(alpha=0.2, color='#7dd3fc', linestyle=':', linewidth=0.8)
 
 # ── Signal helpers ─────────────────────────────────────────────────────────────
 def add_awgn_noise(sig, snr_db):
@@ -600,20 +606,19 @@ MODEL_RESULTS = pd.DataFrame([
 with st.sidebar:
     st.markdown("""
     <div style="text-align:center; padding: 1rem 0 0.5rem;">
-      <div style="font-family:'Cormorant Garamond',serif; font-size:1.65rem; font-weight:700; color:#ffd6e8;">
+      <div style="font-family:'Cormorant Garamond',serif; font-size:1.65rem; font-weight:700; color:#dbeafe;">
         🛰️ CNN NQ
       </div>
-      <div style="font-size:0.70rem; color:rgba(255,214,232,0.7); text-transform:uppercase; letter-spacing:0.1em;">
+      <div style="font-size:0.70rem; color:rgba(219,234,254,0.7); text-transform:uppercase; letter-spacing:0.1em;">
         Network Quality Dashboard
       </div>
     </div>
     """, unsafe_allow_html=True)
     st.markdown('<div class="sidebar-divider"></div>', unsafe_allow_html=True)
 
-    # ─ Dark Mode Toggle ─
+    # ─ Dark Mode Toggle (icône seule, coin fixe en haut à droite) ─
     dark_icon = "☀️" if st.session_state.dark_mode else "🌙"
-    dark_label = "Mode Jour" if st.session_state.dark_mode else "Mode Sombre"
-    if st.button(f"{dark_icon}  {dark_label}", use_container_width=True):
+    if st.button(dark_icon, key="theme_toggle", help="Basculer mode sombre / jour"):
         st.session_state.dark_mode = not st.session_state.dark_mode
         st.rerun()
 
@@ -641,7 +646,7 @@ with st.sidebar:
     <div style='text-align:center; padding: 0.5rem 0; opacity:0.85; font-size:0.73rem; line-height:1.8;'>
       <b>RadioML 2018.01A</b><br>
       CRISP-DM Pipeline<br>
-      <span style='color:#ffd6e8;'>Deep Learning · Transfer Learning</span><br>
+      <span style='color:#dbeafe;'>Deep Learning · Transfer Learning</span><br>
       <span style='opacity:0.6;'>VGG16 · MobileNetV2 · CNN</span>
     </div>
     """, unsafe_allow_html=True)
@@ -692,7 +697,7 @@ with tab1:
         <div class="info-card">
           <b>Zone SNR :</b> {zone_html}<br>
           <b style="margin-top:0.4rem; display:block;">Modulation :</b>
-          <code style="background:rgba(233,30,140,0.1); padding:0.2rem 0.5rem; border-radius:6px;">{mod_type}</code>
+          <code style="background:rgba(14,165,233,0.1); padding:0.2rem 0.5rem; border-radius:6px;">{mod_type}</code>
         </div>
         """, unsafe_allow_html=True)
 
@@ -767,13 +772,13 @@ with tab1:
         st.markdown("**📈 Signal I/Q brut**")
         fig = rose_fig((5, 3))
         ax  = fig.add_subplot(111)
-        ax.fill_between(range(200), iq_sig[:200, 0], alpha=0.15, color='#c2185b')
-        ax.plot(iq_sig[:200, 0], color='#c2185b', linewidth=1.3, label='I')
-        ax.fill_between(range(200), iq_sig[:200, 1], alpha=0.10, color='#f48fb1')
-        ax.plot(iq_sig[:200, 1], color='#f48fb1', linewidth=1.1, label='Q', linestyle='--', alpha=0.85)
+        ax.fill_between(range(200), iq_sig[:200, 0], alpha=0.15, color='#1565c0')
+        ax.plot(iq_sig[:200, 0], color='#1565c0', linewidth=1.3, label='I')
+        ax.fill_between(range(200), iq_sig[:200, 1], alpha=0.10, color='#7dd3fc')
+        ax.plot(iq_sig[:200, 1], color='#7dd3fc', linewidth=1.1, label='Q', linestyle='--', alpha=0.85)
         style_ax(ax, f'Signal {mod_type} | SNR={snr_val}dB', 'Échantillon', 'Amplitude')
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-        ax.legend(fontsize=8, facecolor=fcolor, edgecolor='#c2185b', framealpha=0.8)
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+        ax.legend(fontsize=8, facecolor=fcolor, edgecolor='#1565c0', framealpha=0.8)
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -785,7 +790,7 @@ with tab1:
         im  = ax.imshow(spec[:, :, 0], aspect='auto', origin='lower',
                         cmap=ROSE_CMAP, interpolation='bilinear', vmin=0, vmax=1)
         cbar = plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
-        cbar.ax.tick_params(labelsize=7, colors='#880e4f')
+        cbar.ax.tick_params(labelsize=7, colors='#0b3d66')
         style_ax(ax, 'Spectrogramme 64×64', 'Temps', 'Fréquence')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
@@ -798,10 +803,10 @@ with tab1:
         bar_colors = [CLASS_COLORS[l] for l in QUALITY_LABELS]
         bars = ax.barh(QUALITY_LABELS, probs * 100, color=bar_colors,
                        edgecolor='white', linewidth=1, height=0.55, alpha=0.88)
-        ax.axvline(50, color='#c2185b', linestyle='--', linewidth=1.2, alpha=0.5)
+        ax.axvline(50, color='#1565c0', linestyle='--', linewidth=1.2, alpha=0.5)
         for bar, p in zip(bars, probs):
             ax.text(p * 100 + 1.5, bar.get_y() + bar.get_height()/2,
-                    f'{p:.1%}', va='center', fontsize=10, fontweight='bold', color='#880e4f')
+                    f'{p:.1%}', va='center', fontsize=10, fontweight='bold', color='#0b3d66')
         ax.set_xlim(0, 115)
         style_ax(ax, 'Softmax Output (%)', 'Probabilité (%)', '')
         plt.tight_layout()
@@ -850,9 +855,9 @@ with tab2:
         for at in autotexts:
             at.set_fontsize(10); at.set_fontweight('bold'); at.set_color('white')
         for t in texts:
-            t.set_fontsize(9); t.set_color('#f48fb1' if st.session_state.dark_mode else '#880e4f'); t.set_fontweight('600')
+            t.set_fontsize(9); t.set_color('#7dd3fc' if st.session_state.dark_mode else '#0b3d66'); t.set_fontweight('600')
         ax.set_title('Distribution des Classes', fontsize=11,
-                     color='#f48fb1' if st.session_state.dark_mode else '#880e4f', fontweight='bold')
+                     color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66', fontweight='bold')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -860,15 +865,15 @@ with tab2:
     with r1c2:
         fig = rose_fig((5, 4))
         ax  = fig.add_subplot(111)
-        ax.hist(SNR_array, bins=28, color='#e91e8c', edgecolor='white', linewidth=0.7, alpha=0.85)
+        ax.hist(SNR_array, bins=28, color='#0ea5e9', edgecolor='white', linewidth=0.7, alpha=0.85)
         ax.axvspan(-30,  5, alpha=0.12, color='#ff1744')
         ax.axvspan(  5, 15, alpha=0.12, color='#ff9100')
         ax.axvspan( 15, 35, alpha=0.12, color='#00c853')
         ax.axvline( 5, color='#ff1744', linestyle='--', linewidth=1.8, label='Seuil 5dB')
         ax.axvline(15, color='#00c853', linestyle='--', linewidth=1.8, label='Seuil 15dB')
         style_ax(ax, 'Distribution des SNR', 'SNR (dB)', 'Fréquence')
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-        ax.legend(fontsize=8, facecolor=fcolor, edgecolor='#c2185b')
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+        ax.legend(fontsize=8, facecolor=fcolor, edgecolor='#1565c0')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -884,7 +889,7 @@ with tab2:
         for bar, (name, cnt) in zip(bars, mods_s):
             ax.text(cnt + 0.5, bar.get_y() + bar.get_height()/2,
                     str(cnt), va='center', fontsize=9,
-                    color='#f48fb1' if st.session_state.dark_mode else '#880e4f', fontweight='bold')
+                    color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66', fontweight='bold')
         style_ax(ax, 'Distribution des Modulations', 'Nombre', '')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
@@ -902,9 +907,9 @@ with tab2:
                 ax  = fig.add_subplot(111)
                 ax.fill_between(range(200), X_raw[si, :200, 0], alpha=0.15, color=CLASS_COLORS[cls_name])
                 ax.plot(X_raw[si, :200, 0], color=CLASS_COLORS[cls_name], linewidth=1.2, label='I')
-                ax.plot(X_raw[si, :200, 1], color='#f48fb1', linewidth=1.0, label='Q', alpha=0.7, linestyle='--')
+                ax.plot(X_raw[si, :200, 1], color='#7dd3fc', linewidth=1.0, label='Q', alpha=0.7, linestyle='--')
                 style_ax(ax, f'SNR = {SNR_array[si]} dB', 'Échantillon', 'Amplitude', CLASS_COLORS[cls_name])
-                fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
+                fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
                 ax.legend(fontsize=8, facecolor=fcolor)
                 plt.tight_layout()
                 st.pyplot(fig, use_container_width=True)
@@ -920,9 +925,9 @@ with tab2:
             power = np.mean(X_raw[mask, :, 0]**2 + X_raw[mask, :, 1]**2, axis=1)
             ax.hist(10 * np.log10(power + 1e-10), bins=30, alpha=0.65,
                     color=CLASS_COLORS[cls_name], label=cls_name.upper(), density=True)
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
         style_ax(ax, 'Distribution de la Puissance Moyenne', 'Puissance (dB)', 'Densité')
-        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b')
+        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -942,7 +947,7 @@ with tab2:
         for pc, c in zip(parts['bodies'], colors_vp):
             pc.set_facecolor(c); pc.set_alpha(0.65)
         if 'cmedians' in parts:
-            parts['cmedians'].set_color('#880e4f'); parts['cmedians'].set_linewidth(2)
+            parts['cmedians'].set_color('#0b3d66'); parts['cmedians'].set_linewidth(2)
         ax.set_xticks(range(len(labels_vp)))
         ax.set_xticklabels(labels_vp)
         style_ax(ax, 'Amplitude Crête par Classe', '', '|I|_max')
@@ -965,7 +970,7 @@ with tab3:
                                 ['RdPu', 'magma', 'viridis', 'plasma', 'hot', 'inferno'], index=0)
 
     st.markdown("#### Spectrogrammes par Classe de Qualité (4 exemples chacune)")
-    fig = plt.figure(figsize=(16, 10), facecolor='#1a0011' if st.session_state.dark_mode else '#fff8fb')
+    fig = plt.figure(figsize=(16, 10), facecolor='#070b14' if st.session_state.dark_mode else '#f8fafc')
     gs  = gridspec.GridSpec(3, 4, figure=fig, hspace=0.5, wspace=0.3)
     for ci, cls_name in enumerate(QUALITY_LABELS):
         idxs = np.where(y_small == ci)[0][:4]
@@ -975,9 +980,9 @@ with tab3:
                            cmap=cmap_choice, interpolation='bilinear', vmin=0, vmax=1)
             ax.set_title(f'{CLASS_EMOJIS[cls_name]} {cls_name.upper()}\nSNR={SNR_small[si]}dB',
                          fontsize=8, color=CLASS_COLORS[cls_name], fontweight='bold', pad=4)
-            ax.set_xlabel('Temps', fontsize=7, color='#ad1457')
-            ax.set_ylabel('Fréq.',  fontsize=7, color='#ad1457')
-            ax.tick_params(labelsize=6, colors='#880e4f')
+            ax.set_xlabel('Temps', fontsize=7, color='#0c4a6e')
+            ax.set_ylabel('Fréq.',  fontsize=7, color='#0c4a6e')
+            ax.tick_params(labelsize=6, colors='#0b3d66')
             for sp in ax.spines.values():
                 sp.set_color(CLASS_COLORS[cls_name]); sp.set_linewidth(2)
             plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
@@ -1003,7 +1008,7 @@ with tab3:
         im  = ax.imshow(spec_demo[:, :, 0], aspect='auto', origin='lower',
                         cmap=cmap_choice, interpolation='bilinear', vmin=0, vmax=1)
         cbar = plt.colorbar(im, ax=ax, label='Magnitude normalisée')
-        cbar.ax.tick_params(labelsize=7, colors='#880e4f')
+        cbar.ax.tick_params(labelsize=7, colors='#0b3d66')
         style_ax(ax, f'STFT — {mod_spec} @ {snr_spec}dB → Qualité : {q_demo.upper()}',
                  'Temps (fenêtres)', 'Fréquence (bins)')
         plt.tight_layout()
@@ -1014,12 +1019,12 @@ with tab3:
         fig = rose_fig((6, 4))
         ax  = fig.add_subplot(111)
         freq_slice = spec_demo[IMG_HEIGHT//2, :, 0]
-        ax.fill_between(range(len(freq_slice)), freq_slice, alpha=0.35, color='#e91e8c')
-        ax.plot(freq_slice, color='#c2185b', linewidth=2.2)
+        ax.fill_between(range(len(freq_slice)), freq_slice, alpha=0.35, color='#0ea5e9')
+        ax.plot(freq_slice, color='#1565c0', linewidth=2.2)
         ax.fill_between(range(len(freq_slice)), freq_slice, alpha=0.08,
-                        where=freq_slice > np.mean(freq_slice), color='#880e4f')
+                        where=freq_slice > np.mean(freq_slice), color='#0b3d66')
         style_ax(ax, 'Coupe Fréquentielle (ligne médiane)', 'Bin Temporel', 'Magnitude')
-        ax.axhline(np.mean(freq_slice), color='#ad1457', linestyle=':', linewidth=1.5, alpha=0.7)
+        ax.axhline(np.mean(freq_slice), color='#0c4a6e', linestyle=':', linewidth=1.5, alpha=0.7)
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -1059,8 +1064,8 @@ with tab4:
         ax.set_xticklabels([m.replace('-', '\n') for m in metrics_plot], fontsize=8)
         ax.set_ylim(0.85, 1.02)
         style_ax(ax, 'Métriques Comparatives', '', 'Score')
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-        ax.legend(fontsize=8, facecolor=fcolor, edgecolor='#c2185b', framealpha=0.9)
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+        ax.legend(fontsize=8, facecolor=fcolor, edgecolor='#1565c0', framealpha=0.9)
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -1076,11 +1081,11 @@ with tab4:
                     linewidths=0.8, linecolor='white',
                     annot_kws={'size': 12, 'weight': 'bold', 'color': 'white'})
         ax.set_title('Matrice de Confusion — CNN Scratch (%)', fontsize=10,
-                     color='#f48fb1' if st.session_state.dark_mode else '#880e4f',
+                     color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66',
                      fontweight='bold', pad=8)
-        ax.set_xlabel('Prédictions', color='#ad1457', fontsize=9)
-        ax.set_ylabel('Vraies Étiquettes', color='#ad1457', fontsize=9)
-        ax.tick_params(colors='#f48fb1' if st.session_state.dark_mode else '#880e4f')
+        ax.set_xlabel('Prédictions', color='#0c4a6e', fontsize=9)
+        ax.set_ylabel('Vraies Étiquettes', color='#0c4a6e', fontsize=9)
+        ax.tick_params(colors='#7dd3fc' if st.session_state.dark_mode else '#0b3d66')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -1095,12 +1100,12 @@ with tab4:
         ax.annotate(row['Modèle'], (row['Paramètres']/1e6, row['Accuracy']),
                     textcoords='offset points', xytext=(10, 5),
                     fontsize=9,
-                    color='#f48fb1' if st.session_state.dark_mode else '#880e4f',
+                    color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66',
                     fontweight='bold')
     style_ax(ax, 'Accuracy vs Nombre de Paramètres', 'Paramètres (M)', 'Accuracy')
     ax.set_ylim(0.85, 1.01)
-    fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-    ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b')
+    fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+    ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0')
     plt.tight_layout()
     st.pyplot(fig, use_container_width=True)
     plt.close()
@@ -1150,9 +1155,9 @@ with tab5:
             ax2.plot(ep, t_acc,  color=color, linewidth=1.2, linestyle='--', alpha=0.5, zorder=2)
     style_ax(ax1, 'Val Loss par Modèle', 'Époque', 'Categorical Crossentropy')
     style_ax(ax2, 'Val Accuracy par Modèle', 'Époque', 'Accuracy')
-    fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-    ax1.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b', framealpha=0.9)
-    ax2.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b', framealpha=0.9)
+    fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+    ax1.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0', framealpha=0.9)
+    ax2.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0', framealpha=0.9)
     plt.tight_layout()
     st.pyplot(fig, use_container_width=True)
     plt.close()
@@ -1181,7 +1186,7 @@ with tab5:
                     linewidths=0.8, linecolor='white',
                     annot_kws={'size': 12, 'weight': 'bold', 'color': 'white'})
         ax.set_title('Val Accuracy — Grid Search', fontsize=11,
-                     color='#f48fb1' if st.session_state.dark_mode else '#880e4f', fontweight='bold')
+                     color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66', fontweight='bold')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -1196,10 +1201,10 @@ with tab5:
         ax.axvline(100, color='#ff1744', linestyle='--', linewidth=1.8, label='Seuil 100ms', alpha=0.7)
         for i, (name, ms) in enumerate(bench.items()):
             ax.text(ms + 0.5, i, f'{ms} ms', va='center', fontsize=10, fontweight='bold',
-                    color='#f48fb1' if st.session_state.dark_mode else '#880e4f')
+                    color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66')
         style_ax(ax, 'Benchmark (ms/signal)', 'ms / signal', '')
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b')
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0')
         ax.set_xlim(0, 35)
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
@@ -1372,7 +1377,7 @@ with tab6:
           <span class="arch-tag">Conv2D 128</span><span class="arch-tag">BatchNorm</span>
           <span class="arch-tag">GlobalAvgPool</span><span class="arch-tag">Dense 256</span>
           <span class="arch-tag">Dropout 0.5</span><span class="arch-tag">Softmax 3</span>
-          <div style="margin-top:0.8rem; font-size:0.82rem; font-weight:600; color:#e91e8c;">Acc: 93.0% | AUC: 99.1% 🥇</div>
+          <div style="margin-top:0.8rem; font-size:0.82rem; font-weight:600; color:#0ea5e9;">Acc: 93.0% | AUC: 99.1% 🥇</div>
         </div>
         """, unsafe_allow_html=True)
 
@@ -1386,7 +1391,7 @@ with tab6:
           <span class="arch-tag">GlobalAvgPool</span><span class="arch-tag">Dense 512</span>
           <span class="arch-tag">L2 λ=1e-4</span><span class="arch-tag">Dropout 0.5</span>
           <span class="arch-tag">Softmax 3</span>
-          <div style="margin-top:0.8rem; font-size:0.82rem; font-weight:600; color:#e91e8c;">Acc: 93.0% | AUC: 98.9%</div>
+          <div style="margin-top:0.8rem; font-size:0.82rem; font-weight:600; color:#0ea5e9;">Acc: 93.0% | AUC: 98.9%</div>
         </div>
         """, unsafe_allow_html=True)
 
@@ -1399,7 +1404,7 @@ with tab6:
           <span class="arch-tag">Phase 1: Frozen</span><span class="arch-tag">Phase 2: Fine-tune</span>
           <span class="arch-tag">GlobalAvgPool</span><span class="arch-tag">Dense 256</span>
           <span class="arch-tag">Dropout 0.4</span><span class="arch-tag">Softmax 3</span>
-          <div style="margin-top:0.8rem; font-size:0.82rem; font-weight:600; color:#e91e8c;">Acc: 87.3% | AUC: 97.0%</div>
+          <div style="margin-top:0.8rem; font-size:0.82rem; font-weight:600; color:#0ea5e9;">Acc: 87.3% | AUC: 97.0%</div>
         </div>
         """, unsafe_allow_html=True)
 
@@ -1421,11 +1426,11 @@ with tab6:
         for bar, acc in zip(bars, accs):
             ax.text(bar.get_x() + bar.get_width()/2, acc + 0.001,
                     f'{acc:.1%}', ha='center', fontsize=11, fontweight='bold',
-                    color='#f48fb1' if st.session_state.dark_mode else '#880e4f')
+                    color='#7dd3fc' if st.session_state.dark_mode else '#0b3d66')
         style_ax(ax, 'Accuracy Comparative des Modèles', 'Modèle', 'Accuracy')
-        ax.axhline(0.90, color='#e91e8c', linestyle='--', linewidth=1.5, alpha=0.6, label='Seuil 90%')
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b')
+        ax.axhline(0.90, color='#0ea5e9', linestyle='--', linewidth=1.5, alpha=0.6, label='Seuil 90%')
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0')
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -1438,16 +1443,16 @@ with tab6:
         vgg_scores = [0.9300, 0.9295, 0.9297, 0.9300, 0.9889]
         mob_scores = [0.8733, 0.8742, 0.8762, 0.8733, 0.9704]
         x = np.arange(len(metrics))
-        ax.plot(x, cnn_scores, 'o-', color='#e91e8c', linewidth=2.5, markersize=8, label='CNN Scratch 🥇', zorder=3)
-        ax.fill_between(x, cnn_scores, alpha=0.1, color='#e91e8c')
-        ax.plot(x, vgg_scores, 's--', color='#c2185b', linewidth=2, markersize=7, label='VGG16', zorder=2)
-        ax.plot(x, mob_scores, '^:', color='#f48fb1', linewidth=1.8, markersize=7, label='MobileNetV2', zorder=2)
+        ax.plot(x, cnn_scores, 'o-', color='#0ea5e9', linewidth=2.5, markersize=8, label='CNN Scratch 🥇', zorder=3)
+        ax.fill_between(x, cnn_scores, alpha=0.1, color='#0ea5e9')
+        ax.plot(x, vgg_scores, 's--', color='#1565c0', linewidth=2, markersize=7, label='VGG16', zorder=2)
+        ax.plot(x, mob_scores, '^:', color='#7dd3fc', linewidth=1.8, markersize=7, label='MobileNetV2', zorder=2)
         ax.set_xticks(x)
         ax.set_xticklabels(metrics, fontsize=8)
         ax.set_ylim(0.85, 1.01)
         style_ax(ax, 'Profil de Performance (Toutes Métriques)', '', 'Score')
-        fcolor = '#2d0020' if st.session_state.dark_mode else '#fce4ec'
-        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#c2185b', framealpha=0.9)
+        fcolor = '#0f2436' if st.session_state.dark_mode else '#e0f2fe'
+        ax.legend(fontsize=9, facecolor=fcolor, edgecolor='#1565c0', framealpha=0.9)
         plt.tight_layout()
         st.pyplot(fig, use_container_width=True)
         plt.close()
@@ -1509,6 +1514,6 @@ with tab6:
       <b>🛰️ CNN Network Quality Dashboard v3.0</b><br>
       Projet Deep Learning · Méthodologie CRISP-DM · Dataset RadioML 2018.01A<br>
       VGG16 · MobileNetV2 · CNN Scratch · STFT Spectrogrammes · Transfer Learning<br>
-      <span style="color:#e91e8c;">Made with ❤️ & Streamlit</span>
+      <span style="color:#0ea5e9;">Made with ❤️ & Streamlit</span>
     </div>
     """, unsafe_allow_html=True)
